@@ -1,4 +1,4 @@
-CFLAGS = -std=c11 -Iinclude -Llib
+CFLAGS = -std=c++17 -Iinclude -Llib -g
 
 default:
-	gcc $(CFLAGS) -o main.exe main.c -lraylib -lgdi32 -lwinmm && ./main
+	g++ $(CFLAGS) -o main main.cpp -lraylib -lgdi32 -lwinmm && ./main
